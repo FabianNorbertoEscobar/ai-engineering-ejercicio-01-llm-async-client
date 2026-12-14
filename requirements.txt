@@ -1,0 +1,6 @@
+openai>=3.68,<4
+anthropic>=0.125,<1
+pydantic>=2,<3
+python-dotenv>=1,<2
+httpx>=0.25,<1
+httpx2>=2.12,<3
